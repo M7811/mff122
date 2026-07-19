@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مرحبا مبسط</title>
+    <link rel="stylesheet" href="indx.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- أزرار اختيار مخفية للتحكم في تنقل الشاشات عبر CSS pure -->
+        <input type="radio" name="screens" id="screen-1" checked>
+        <input type="radio" name="screens" id="screen-2">
+        <input type="radio" name="screens" id="screen-3">
+        <input type="radio" name="screens" id="screen-4">
+        <input type="radio" name="screens" id="screen-5">
+
+        <!-- شريط التنقل الجانبي -->
+        <nav class="sidebar">
+            <div class="logo">لوحة التحكم</div>
+            <ul>
+                <li><label for="screen-1">الشاشة الأولى</label></li>
+                <li><label for="screen-2">الشاشة الثانية</label></li>
+                <li><label for="screen-3">الشاشة الثالثة</label></li>
+                <li><label for="screen-4">الشاشة الرابعة</label></li>
+                <li><label for="screen-5">الشاشة الخامسة</label></li>
+            </ul>
+        </nav>
+
+        <!-- منطقة المحتوى التي تضم الشاشات الخمس -->
+        <main class="content-area">
+            
+            <!-- الشاشة الأولى -->
+            <section class="screen view-1">
+                <div class="card">
+                    <h1>مرحبا بكم</h1>
+                    <p>الحمد لله</p>
+                </div>
+            </section>
+
+            <!-- الشاشة الثانية -->
+            <section class="screen view-2">
+                <div class="card">
+                    <h1> 2مرحبا بكم</h1>
+                    <p>الله اكبر</p>
+                </div>
+            </section>
+
+            <!-- الشاشة الثالثة -->
+            <section class="screen view-3">
+                <div class="card">
+                    <h1>3مرحبا بكم</h1>
+                    <p>بسم الله</p>
+                </div>
+            </section>
+
+            <!-- الشاشة الرابعة -->
+            <section class="screen view-4">
+                <div class="card">
+                    <h1>4مرحبا بكم</h1>
+                    <p>والله</p>
+                </div>
+            </section>
+
+            <!-- الشاشة الخامسة -->
+            <section class="screen view-5">
+                <div class="card">
+                    <h1>5مرحبا بكم</h1>
+                    <p>الحمد لله</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
